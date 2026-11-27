@@ -1,0 +1,30 @@
+:root { --bg:#fff5f3; --card:#fff; --text:#2d2a32; --accent:#e5533d; --muted:#8a8590; --track:#f3dcd7; }
+body.break { --bg:#eef8f3; --accent:#2f9e6e; --track:#d3ebdf; }
+body.long { --bg:#eef3fb; --accent:#3b72c9; --track:#d6e1f4; }
+* { box-sizing:border-box; }
+body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
+       background:var(--bg); color:var(--text); font-family:system-ui,"Malgun Gothic",sans-serif; transition:background .4s; }
+.card { background:var(--card); border-radius:24px; padding:32px 28px; width:min(92vw,380px);
+        box-shadow:0 10px 40px rgba(0,0,0,.08); text-align:center; }
+h1 { font-size:1.2rem; margin:0 0 20px; }
+.modes { display:flex; gap:6px; margin-bottom:24px; }
+.modes button { flex:1; padding:8px 4px; border:0; border-radius:10px; background:var(--track);
+                color:var(--text); font-size:.85rem; cursor:pointer; }
+.modes button.active { background:var(--accent); color:#fff; }
+.ring { position:relative; width:240px; height:240px; margin:0 auto 24px; }
+.ring svg { transform:rotate(-90deg); }
+.ring circle { fill:none; stroke-width:10; }
+.ring .track { stroke:var(--track); }
+.ring .bar { stroke:var(--accent); stroke-linecap:round; transition:stroke-dashoffset .3s linear; }
+.time { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; }
+.time b { font-size:3.2rem; font-variant-numeric:tabular-nums; }
+.time span { color:var(--muted); font-size:.85rem; }
+.controls { display:flex; gap:10px; justify-content:center; }
+.controls button { padding:12px 20px; border:0; border-radius:12px; font-size:1rem; cursor:pointer; }
+#start { background:var(--accent); color:#fff; }
+#stop, #reset { background:var(--track); color:var(--text); }
+.stats { margin-top:22px; color:var(--muted); font-size:.85rem; }
+.settings { margin-top:18px; display:flex; gap:8px; justify-content:center; font-size:.8rem; color:var(--muted); }
+.settings input { width:48px; padding:4px; border:1px solid var(--track); border-radius:6px; text-align:center; }
+.settings-link { display:inline-block; margin-top:18px; padding:8px 16px; border-radius:10px;
+                 background:var(--track); color:var(--text); text-decoration:none; font-size:.9rem; }

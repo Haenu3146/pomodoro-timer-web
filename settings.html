@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>설정 · 뽀모도로 타이머</title>
+<link rel="stylesheet" href="settings.css">
+</head>
+<body>
+<main class="card">
+  <h3>Setting</h3>
+  <form class="fields" id="form">
+    <label>집중 시간 (분) <input type="number" id="s-focus" min="1" max="60" value="25"></label>
+    <label>짧은 휴식 (분) <input type="number" id="s-short" min="1" max="60" value="5"></label>
+    <label>긴 휴식 (분) <input type="number" id="s-long" min="1" max="60" value="15"></label>
+    <p id="msg" class="msg" role="status"></p>
+    <button type="submit" id="save">저장</button>
+  </form>
+  <a class="back" href="index.html">메인으로 돌아가기</a>
+</main>
+<script src="settings.js"></script>
+</body>
+</html>
